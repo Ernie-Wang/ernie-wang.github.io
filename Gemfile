@@ -20,4 +20,6 @@ end
 group :other_plugins do
     gem 'httparty'
     gem 'feedjira'
+    # Same version as the one built into Ruby 3.0.2. A newer uri makes `bundle exec` fail.
+    gem 'uri', '0.10.1'
 end
