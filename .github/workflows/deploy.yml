@@ -20,6 +20,7 @@ jobs:
       uses: ruby/setup-ruby@v1
       with:
         ruby-version: '3.0.2'
+        bundler: '2.5.23' # the Bundler shipped with Ruby 3.0.2 clashes with newer uri gems
         bundler-cache: true
     - name: Install deps
       run: |
