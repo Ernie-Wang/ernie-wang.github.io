@@ -23,6 +23,131 @@ article{PhysRev.47.777,
   selected={true}
 }
 
+@article{wang2027vr,
+  title={A {VR} game-based interactive walking system using wearable gait indicator: A pilot study on user engagement and control modalities},
+  author={Wang, Chang-Wen and Zhang, Han and Osawa, Keisuke and Nakagawa, Kei and Tanaka, Eiichiro},
+  abstract={Elderly individuals with insufficient physical activity face elevated stroke risk, yet walking assistance devices meant to improve gait often fail to sustain engagement, since users unaccustomed to exercise experience fatigue and low motivation. To address both problems together, we developed a lightweight exercise-promotion system integrating a wearable gait indicator, wearable display, and head-mounted IMU camera into a virtual reality platform, projecting real-time gait data onto an avatar in a gamified environment to keep users engaged. This work extends our prior system with a new head orientation control modality alongside the original foot posture control, and evaluates each modality in its own experiment. In a pilot study with four young adults, foot posture control increased calories burned per kilometer but reduced total walking distance and exercise volume compared to normal walking. Evaluated separately on an indoor treadmill, head orientation control kept the LF/HF ratio, which compares low-frequency to high-frequency heart-rate variability power and serves as a proxy for autonomic arousal, higher than in the no-game condition. Together, these findings demonstrate the technical feasibility of coupling gait indication with virtual reality gamification, with head orientation control specifically sustaining engagement, and identify design tradeoffs and next steps, including validation with elderly participants, for future development.},
+  journal={Multimedia Tools and Applications},
+  volume={86},
+  number={1},
+  pages={4},
+  year={2027},
+  publisher={Springer},
+  url={https://doi.org/10.1007/s11042-026-22071-2},
+  html={https://doi.org/10.1007/s11042-026-22071-2}
+}
+
+@article{wang2026mixed,
+  title={Mixed-Control Ankle Assistance and {Hopf-CPG} Cadence Estimation for Walking Exercise Promotion},
+  author={Wang, Chang-Wen and Wang, Donglin and Wang, Huan and Yan, Shuo and Osawa, Keisuke and Tanaka, Eiichiro},
+  abstract={Walking exercise is essential for physical health in aging societies, but age-related ankle muscle weakness impairs push-off force and toe clearance, limiting safe and continuous locomotion. Wearable ankle-assist devices offer a practical solution, but existing designs suffer from two limitations: single-mode control that ignores the distinct biomechanical demands of each gait phase, and cadence estimators that passively follow rather than resist fatigue-induced slowing. We propose a mixed-control ankle-assist system paired with a Hopf-oscillator-based central pattern generator (CPG) for cadence moderation. The mixed controller assigns torque, angular, and free-mode control across five gait phases, guided by a particle swarm optimization (PSO) sensor fusion method for real-time phase recognition; although a fine-tuned pressure-only baseline achieves slightly higher raw accuracy, we adopt PSO fusion because it alone can separate the ankle's swing sub-phases, trading a small accuracy cost for smoother assistance. In treadmill experiments, the mixed controller increased walking distance by 12\% and reduced heart rate change rate by 48\% compared with no assistance. Under induced fatigue, the CPG increased walking distance while reducing heart rate change rate and energy expenditure relative to a history-based baseline. These results show that combining phase-adaptive control with cadence moderation forms an effective foundation for ankle-assist devices for sustained walking exercise, motivating future work on unified integration and real-world validation with older adults.},
+  journal={Journal of Robotics and Mechatronics},
+  volume={38},
+  number={6},
+  pages={1727--1745},
+  year={2026},
+  publisher={Fuji Technology Press},
+  url={https://doi.org/10.20965/jrm.2026.p1727},
+  html={https://doi.org/10.20965/jrm.2026.p1727},
+  pdf={wang2026mixed.pdf}
+}
+
+@inproceedings{wang2026virtual,
+  title={Development of a Virtual Human Simulation for Exoskeleton Evaluation Using Deep Reinforcement Learning},
+  author={Wang, Chang-Wen and Lu, Tianyu and Wang, Donglin and Huang, Chunming and Zhang, Ruixuan and Osawa, Keisuke and Yuge, Louis and Tanaka, Eiichiro},
+  abstract={This research demonstrates the development of a virtual human simulation to evaluate exoskeleton influence using deep reinforcement learning. Simulating user reactions when losing balance is challenging. To address this, we propose a virtual human integrated exoskeleton evaluation framework for testing controllers within a simulator. A musculoskeletal model from MyoSuite is trained via a neural network to walk like a human using Soft Actor-Critic combined with SEED-RL for parallel computing. To accelerate training, a natural human gait model from a database is introduced. After training, the musculoskeletal controller imitates human reactions during locomotion when training the exoskeleton controller. The controller is validated against real human EMG data; its muscle activation timing closely matches human walking patterns, particularly for key locomotion muscles such as the tibialis anterior and gastrocnemius, demonstrating realistic neuromuscular behavior. We then demonstrate how the framework trains the exoskeleton controller to consider these user reactions. Results show the exoskeleton can support humans even when muscle ability is insufficient for locomotion. The relationship between required exoskeleton torque and user muscle ability is reciprocal. Our framework allows developers to rapidly evaluate assistive device effects when attached to users, enabling broader usage by training different controllers to simulate various patient types.},
+  booktitle={IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)},
+  pages={1--8},
+  year={2026},
+  publisher={IEEE},
+  url={https://doi.org/10.1109/RO-MAN72286.2026.11714566},
+  html={https://doi.org/10.1109/RO-MAN72286.2026.11714566}
+}
+
+@inproceedings{wang2026neural,
+  title={Development of an Ankle Assist Device with Neural-Network-Based Gait Phase Recognition and {Hopf-CPG}-Based Walking-Cycle Facilitation},
+  author={Wang, Donglin and Yan, Shuo and Wang, Huan and Wang, Chang-Wen and Osawa, Keisuke and Tanaka, Eiichiro},
+  booktitle={IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)},
+  pages={2197--2204},
+  year={2026},
+  publisher={IEEE},
+  url={https://doi.org/10.1109/RO-MAN72286.2026.11714568},
+  html={https://doi.org/10.1109/RO-MAN72286.2026.11714568}
+}
+
+@inproceedings{wang2026development,
+  title={Development of a Mixed-control Ankle Assist Device with Sensor-fusion-based Phase Recognition for Walking Exercise Promotion},
+  author={Wang, Chang-Wen and Wang, Donglin and Wang, Huan and Yan, Shuo and Osawa, Keisuke and Nakagawa, Kei and Tanaka, Eiichiro},
+  booktitle={IEEE International Conference on Robotics and Automation (ICRA)},
+  pages={20035--20042},
+  year={2026},
+  publisher={IEEE},
+  url={https://doi.org/10.1109/ICRA57385.2026.11696155},
+  html={https://doi.org/10.1109/ICRA57385.2026.11696155}
+}
+
+@inproceedings{tanaka2026visual,
+  title={Development of Visual Assist Systems Using Mixed Reality for Promoting Walking Exercise},
+  author={Tanaka, Eiichiro and Wang, Chang-Wen and Zhang, Han and Gao, Qirui and Osawa, Keisuke},
+  booktitle={International Conference on Motion Assisting Devices for Limbs (ASSIST 2025)},
+  pages={125--137},
+  year={2026},
+  publisher={Springer Nature Switzerland},
+  url={https://doi.org/10.1007/978-3-032-15271-8_7},
+  html={https://doi.org/10.1007/978-3-032-15271-8_7}
+}
+
+@article{wang2025emotion,
+  title={Development of emotion recognition for rehabilitation feedback system using wavelet transform and {LSTM}},
+  author={Wang, Chang-Wen and Zhang, Yue and Osawa, Keisuke and Nakagawa, Kei and Tanaka, Eiichiro},
+  abstract={Human assist devices have been used to assist users in rehabilitation environments to correct patients' motions to increase the rehabilitation quality. However, they are usually a routing working machine that cannot consider the patient's emotions. By introducing emotion recognition into the system, the device can detect the user's condition more accurately and provide a corresponding action to improve the experience. This study focuses on enhancing the precision of emotion recognition for a rehabilitation device designed for stroke patients, which will adjust according to their emotional state to improve their rehabilitation experience. In this study, the Database for Emotion Analysis using Physiological Signals (DEAP) is leveraged, which includes multimodal physiological signals and subjective emotion ratings from 32 participants watching 40 emotion-evoking video clips that is suitable for neural network training. Two preprocessing methods, Short-Time Fourier Transform (STFT) and Wavelet Transform (WT), are considered for utilizing the dataset. Additionally, DNN, DenseNet, and Long Short-Term Memory (LSTM) networks are considered the core of the classification method, which will determine the emotion into 3, 5, or 9 categories. The result indicates that STFT and WT preserve temporal and frequency information that can benefit the classification. Among the models, LSTM demonstrates superior capability in capturing sequential data features from EEG signals, leading to higher accuracy rates. Throughout experiments, the best performance was achieved with the LSTM network processed with WT, with accuracies of 88\% for valence and 90\% for arousal in 3 × 3 classification, which is better than the previous system. This comprehensive analysis underscores the importance of choosing appropriate signal processing techniques and neural network architectures to enhance the precision and reliability of emotion recognition systems using EEG data. It can be further applied to detect patients' conditions to provide a better rehabilitation experience for stroke patients.},
+  journal={ROBOMECH Journal},
+  volume={12},
+  number={1},
+  pages={35},
+  year={2025},
+  publisher={Springer},
+  url={https://doi.org/10.1186/s40648-025-00322-5},
+  html={https://doi.org/10.1186/s40648-025-00322-5},
+  pdf={wang2025emotion.pdf}
+}
+
+@inproceedings{wang2024exercise,
+  title={Development and Application of an Exercise-promoting System for the Elderly with a Gait Indicator},
+  author={Wang, Chang-Wen and Zhang, Han and Osawa, Keisuke and Nakagawa, Kei and Tanaka, Eiichiro},
+  booktitle={IEEE International Conference on Cyborg and Bionic Systems (CBS)},
+  pages={249--254},
+  year={2024},
+  publisher={IEEE},
+  url={https://doi.org/10.1109/CBS61689.2024.10860443},
+  html={https://doi.org/10.1109/CBS61689.2024.10860443}
+}
+
+@inproceedings{wang2024wavelet,
+  title={Using Wavelet Transform and {LSTM} for Emotion Recognition as Feedback for Rehabilitation System},
+  author={Wang, Chang-Wen and Zhang, Yue and Osawa, Keisuke and Nakagawa, Kei and Tanaka, Eiichiro},
+  booktitle={JSME International Conference on Advanced Mechatronics (ICAM)},
+  year={2024}
+}
+
+@inproceedings{wang2024adaptive,
+  title={Adaptive Gait Model with Hybrid Control for Mass Production Oriented Exoskeleton},
+  author={Wang, Chang-Wen and Wang, Yun-Tian and Osawa, Keisuke and Nakagawa, Kei and Tanaka, Eiichiro},
+  booktitle={IEEE International Conference on Advanced Robotics and Mechatronics (ICARM)},
+  pages={146--151},
+  year={2024},
+  publisher={IEEE},
+  url={https://doi.org/10.1109/ICARM62033.2024.10715886},
+  html={https://doi.org/10.1109/ICARM62033.2024.10715886}
+}
+
+@inproceedings{wang2022collision,
+  title={A Collision-free Trajectory Planning for Multi-{DoF} Manipulator using {FABRIK}-based Vortex Motion Policy},
+  author={Wang, Chang-Wen and Li, Tzuu-Hseng S},
+  booktitle={International Conference on Advanced Robotics and Intelligent Systems (ARIS)},
+  year={2022}
+}
+
 @article{su2022fully,
   title={A Fully Automatic Calibration for Vision-Based Selective Compliance Assembly Robot Arm and Its Application to Intelligent Wafer Inspection Scheduling},
   author={Su, Yu-Ting and Li, Tzuu-Hseng S and Chen, Meng-Xue and Lin, Song-Jin and Yang, Cheng-Yeh and Wang, Chang-Wen and Tsao, Hsu-Ming and Zhan, Cheng-Han},

@@ -36,5 +36,5 @@ During my first summer vacation, I assisted in a quadcopter project led by disti
     </div>
 </div>
 <div class="caption">
-    This image can also have a caption. It's like magic.
+    The quadcopter on the test platform.
 </div>

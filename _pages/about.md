@@ -19,7 +19,11 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
 
-I completed my M.S from the Department of Electrical Engineering, National Cheng Kung University, Taiwan, in 2022, advised by Distinguished Prof. [Tzuu-Hseng S. Li](https://researchoutput.ncku.edu.tw/en/persons/tzuu-hseng-s-li) at the [aiRobots Lab](http://www.airobotslab.com.tw/member.html), working on humanoid and home service robots. I'm currently seeking opportunities to pursue my Ph.D.
+I'm a Research Associate and Ph.D. student at the [Graduate School of Information, Production and Systems](https://www.waseda.jp/fsci/gips/en/), Waseda University, Japan, where I work with Prof. Eiichiro Tanaka. I expect to finish my Ph.D. in March 2027.
+
+My research is about walking-assist robots that work together with people. I train reinforcement learning controllers in simulation, run them on real exoskeletons, and test them in experiments with participants. I also work on ankle-assist devices and VR games that help people enjoy walking exercise. In 2025, I was an AI simulation engineer intern at [WOTA Corp.](https://wota.co.jp/), where I worked on simulation and prediction for their newest personal water filtration system.
+
+Before coming to Japan, I received my M.S. from the Department of Electrical Engineering, National Cheng Kung University, Taiwan, in 2022, advised by Distinguished Prof. [Tzuu-Hseng S. Li](https://researchoutput.ncku.edu.tw/en/persons/tzuu-hseng-s-li) at the [aiRobots Lab](http://www.airobotslab.com.tw/member.html), working on humanoid and home service robots.
 
 I'm interested in bringing robots into human life on both public and private occasions. While mobile platform robots have been commonly used to reduce human workload, I believe robots with manipulators hold the key to actually "serving" humans. In addition, I focus on designing an interface that could shorten the distance between robots and humans, making robots more straightforward to non-professional users.
 

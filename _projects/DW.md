@@ -17,7 +17,8 @@ In addition, we developed the robot's communication system based on an ad-hoc ne
 
 Throughout the search, a robot will transmit its current position and the terrain within the debris through other robots or transmitters, allowing the rescue team to plan a more efficient extracting strategy according to the information. Robots will also detect if there is a victim and mark the position to notify rescuers.
 
-My contributions are designing the robot's control system, motor drive board, and pathfinding algorithm in a complex environment based on rapidly-exploring random trees* ([RRT*](https://core.ac.uk/download/pdf/87654089.pdf)). 
+I led the team, and my contributions are designing the robot's control system, motor drive board, and pathfinding algorithm in a complex environment based on rapidly-exploring random trees* ([RRT*](https://core.ac.uk/download/pdf/87654089.pdf)). 
+I also used Docker to quickly set up the same system on every robot, designed the ad-hoc network that drops relay nodes when the signal is weak, and ran the victim search and localization algorithm on a Jetson Nano.
 
 <style>
 .video-container { position: relative; padding-bottom: 56.25%; padding-top: 30px; height: 0; overflow: hidden;}

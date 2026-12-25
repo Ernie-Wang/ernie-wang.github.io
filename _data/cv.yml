@@ -4,20 +4,32 @@
     - name: Full Name
       value: Chang-Wen Wang
     - name: Languages
-      value: Chinese, English
+      value: Chinese, English (IELTS 7), Japanese (can read, learning to speak)
     - name: Programming
-      value: C/C++, Python, MatLab, Javascript
-    - name: Software
-      value: ROS/ROS2, PyTorch, CMake, Solidwork
+      value: C/C++, Python, MATLAB, JavaScript
+    - name: Robotics
+      value: ROS/ROS 2, Linux, Docker, API design, CMake
+    - name: AI
+      value: Reinforcement learning (SAC, SEED-RL), PyTorch, TensorFlow, MuJoCo, MuJoCo Warp
+    - name: Embedded
+      value: NVIDIA Jetson, real-time control, sensor fusion, SolidWorks
 
 - title: Education
   type: time_table
   contents:
+    - title: Ph.D. Program
+      institution: Graduate School of Information, Production and Systems, Waseda University, Kitakyushu, Japan
+      year: 2023 - now
+      description:
+        - Expected to finish in March 2027.
+        - "Fields: robotics, reinforcement learning, and human-robot collaboration"
+        - "Topic: learning-based control and real-world deployment of walking-assist robots that work with people"
     - title: Master of Science
       institution: National Cheng Kung University, Tainan, Taiwan
       year: 2022
       description:
-        - Adviced by Distinguished Prof. Tzuu-Hseng S. Li at aiRobots Lab.
+        - GPA 3.9 / 4.3
+        - Advised by Distinguished Prof. Tzuu-Hseng S. Li at aiRobots Lab.
         # - title: Description 3.
         #   contents:
         #     - Sub-description 1.
@@ -25,10 +37,26 @@
     - title: Bachelor of Science
       institution: National Cheng Kung University, Tainan, Taiwan
       year: 2020
+      description:
+        - GPA 3.6 / 4.3
 
 - title: Experience
   type: time_table
   contents:
+    - title: Research Associate
+      institution: Waseda University, Kitakyushu, Japan
+      year: 2026 - now
+      description:
+        - Since April 2026
+        - Made human body simulation up to 10 times faster with MuJoCo Warp
+    - title: AI Simulation Engineer (Intern)
+      institution: <a href="https://wota.co.jp/">WOTA Corp.</a>, Japan (water reuse systems)
+      year: 2025
+      description:
+        - July to November 2025
+        - Worked on system simulation and prediction for their newest personal water filtration system
+        - Turned the real system design into a modular, general-purpose simulator
+        - Kept the long-term prediction error of the neural network within 1% of real data
     - title: Society Advisor
       institution: Society of Physics, Tainan First Senior High School, Tainan, Taiwan
       year: 2020 - 2022
@@ -43,12 +71,28 @@
     #         - Sub-description 1.
     #         - Sub-description 2.
 
+- title: Research Projects
+  type: time_table
+  contents:
+    - title: <a href="/projects/exoskeleton/">Lower-Limb Exoskeleton with Reinforcement Learning</a>
+      year: 2023 - now
+      description:
+        - Lead the development group
+        - Split logging, motor control, sensing, and posture control into separate programs connected with ROS 2
+        - Trained the assist controller with two-stage reinforcement learning (SAC, MuJoCo)
+        - Deployed it in C++ on a Jetson Orin Nano (20 Hz policy, 200 Hz motor control loop)
+    - title: <a href="/projects/ankle/">Ankle-Assist Device for Older Adults</a>
+      year: 2023 - now
+      description:
+        - Built real-time assistance in C based on gait phase recognition, and cut the response delay from 200 ms to 50 ms
+        - Increased walking distance by 12% and reduced the heart rate change rate by 48% compared with no assistance
+
 - title: Open Source Projects
   type: time_table
   contents:
     - title: <a href="https://github.com/Ernie-Wang/aiRobots_docker">aiRobots_docker</a>
-      year: 2021-now
-      description: Docker-compose repositories for all the docker environments I need during my master's degree.
+      year: 2021-2022
+      description: Docker-compose repositories for all the docker environments I needed during my master's degree.
 
     - title: <a href="https://github.com/Ernie-Wang/Handcraft_CNN">Handcraft_CNN</a>
       year: 2020
@@ -56,7 +100,7 @@
       
     - title: <a href="https://gitlab.com/Ernie_Wang/nrf24_with_uart">nrf24_with_uart</a>
       year: 2019
-      description: A library for Arduino to comunicate with NRF24L01 using UART.
+      description: A library for Arduino to communicate with NRF24L01 using UART.
       
     - title: <a href="https://github.com/NekoSaiKou/Single_Chip">Single_chip</a>
       year: 2019
@@ -64,7 +108,7 @@
   
     - title: <a href="https://gitlab.com/2019_NCKU_OS_G2/group-chat">group-chat</a>
       year: 2019
-      description: A chat room project based on Socket protocal.
+      description: A chat room project based on the Socket protocol.
       
     - title: <a href="https://gitlab.com/Ernie_Wang/somatosensory_quadcopter">somatosensory_quadcopter</a>
       year: 2016-2017
@@ -77,6 +121,18 @@
 - title: Honors and Awards
   type: time_table
   contents:
+    - year: 2024
+      title: <b>Session Best Presentation Award</b>
+      description:
+        - International Collaboration Symposium on Information, Production and Systems (ISIPS 2024)
+    - year: 2024
+      title: <b>Best Presentation Award Finalist</b>
+      description:
+        - JSME International Conference on Advanced Mechatronics (ICAM 2024)
+    - year: 2024
+      title: <b>W-SPRING Scholarship</b>
+      description:
+        - Scholarship of 2.7 million yen per year funded by the Japan Science and Technology Agency (JST)
     - year: 2022
       title: <b>Second Best Student Award</b>
       description: 
@@ -86,7 +142,7 @@
       description: 
         - Awarded by Robotics Society of Taiwan for being one of the top three master's thesis of the year
     - year: 2019
-      title: <b>Three Champion in Androsot competition</b>
+      title: <b>Triple Champion in the AndroSot Competition</b>
       description: 
         - Awarded by Federation of International Robot Sport Association for outperformed other teams in all three tournaments
     - year: 2018
@@ -97,8 +153,11 @@
 - title: Academic Interests
   type: nested_list
   contents:
-    - title: Robitcs
+    - title: Robotics
       items: 
+        - Walking-assist robots and exoskeletons
+        - Reinforcement learning and sim-to-real transfer
+        - Human-robot collaboration
         - Manipulator control
         - Humanoid robots
     - title: System design

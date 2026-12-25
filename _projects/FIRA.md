@@ -54,7 +54,8 @@ My responsibilities are the communication system for robots and the computer, th
 Through my development, I achieved:
 1. Reduced the communication time up to 80% compare to the wifi-based counterparts.
 2. Reduced the robot response time and increased robot action stability by designing safe interruptions.
-3. Redesign the robot to integrate the communication chip, low battery alarm, and player selection switch to minimize maintenance time.
+3. Built an API for the communication system, which made it easier for the team to use.
+4. Redesigned the robot to integrate the communication chip, low battery alarm, and player selection switch to minimize maintenance time.
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-8 mt-3 mt-md-0">
@@ -65,7 +66,7 @@ Through my development, I achieved:
     </div>
 </div>
 <div class="caption">
-    Overall system structure on the right, and our robot on the left.
+    Overall system structure on the left, and our robot on the right.
 </div>
 
 <div class="row">
